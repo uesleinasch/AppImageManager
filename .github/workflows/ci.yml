@@ -55,7 +55,7 @@ jobs:
       - run: flutter build linux --release
       - run: ./packaging/linux/build_deb.sh "0.0.0~ci${{ github.run_number }}" amd64
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: appimage-manager-deb
           path: build/deb/*.deb
